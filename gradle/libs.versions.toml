@@ -1,13 +1,13 @@
 [versions]
 mapstruct = "1.6.3"
-lombok = "1.18.44"
-postgresql = "42.7.10"
+lombok = "1.18.46"
+postgresql = "42.7.11"
 liquibase = "5.0.2"
-springdoc = "3.0.2"
+springdoc = "3.0.3"
 test-containers-postgresql = "1.21.4"
 slf4j = "2.0.17"
 junitAssert = '5.1.1'
-spring-kafka = "4.0.4"
+spring-kafka = "4.0.5"
 protobuf = "4.34.1"
 
 [libraries]
