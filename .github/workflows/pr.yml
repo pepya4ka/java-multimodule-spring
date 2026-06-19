@@ -14,7 +14,7 @@ jobs:
     container:
       image: eclipse-temurin:25-jdk
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
