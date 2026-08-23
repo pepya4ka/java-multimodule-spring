@@ -10,9 +10,8 @@ on:
 jobs:
   Build:
     name: Build & test
-    runs-on: self-hosted
-    container:
-      image: eclipse-temurin:25-jdk
+    runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v6
         with:
